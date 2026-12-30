@@ -2,9 +2,9 @@
 
 A technology-agnostic repository foundation for consistent, maintainable, and professional software projects.
 
-## Status
+## Versions and Releases
 
-This repository is under initial development and has no stable release yet. The first stable release is planned as `v1.0.0`.
+This repository follows [Semantic Versioning](https://semver.org/). Published versions and their release notes are listed on the [Releases page](https://github.com/xavigiestas/project-template/releases). Notable changes for each version are recorded in the [changelog](CHANGELOG.md).
 
 ## Purpose and Audience
 
@@ -79,7 +79,15 @@ SECURITY.md
 
 ## Usage
 
-GitHub template-based creation will become available once the repository is activated as a template. Until then, reuse the foundation manually:
+### Create a Repository from the Template
+
+This repository is a GitHub template repository.
+
+1. Select **Use this template** on the repository page, then **Create a new repository**. Alternatively, run `gh repo create my-project --template xavigiestas/project-template --private`. Here, `my-project` is an example repository name; use `--public` instead of `--private` when a public repository is intended.
+2. Customize the new repository as described below.
+3. Configure the new repository's settings.
+
+### Reuse the Files Manually
 
 1. Clone or download this repository.
 2. Copy the required public template files into your new repository.
@@ -92,9 +100,9 @@ GitHub template-based creation will become available once the repository is acti
 - Choose an appropriate license for your new project. Preserve the original copyright and MIT license notices for reused material where required.
 - Review `CONTRIBUTING.md`, `SECURITY.md`, and the documents in `docs/`, and adapt them to your project and reporting channels.
 - Create the `bug` and `enhancement` labels used by the issue forms if your new repository does not already have them.
-- Configure repository settings separately. They are not inherited from a template; see the recommendations in the [Git Workflow](docs/development/git-workflow.md).
+- Configure your repository's settings, required status checks, and security reporting features yourself. They are not inherited from a template; see the recommendations in the [Git Workflow](docs/development/git-workflow.md).
 - Start a new `CHANGELOG.md` for your project, keeping the `[Unreleased]` section.
-- Keep or adapt the quality tooling in `package.json` and `scripts/quality/`. It is development tooling, not an application stack. See [Repository Quality Checks](docs/development/testing.md#repository-quality-checks).
+- Keep or adapt the quality tooling as a set: the workflow `.github/workflows/quality.yml`, `package.json` and `package-lock.json`, `scripts/quality/`, `tests/quality/`, `.markdownlint-cli2.yaml`, and `.editorconfig`. Preserve the `node_modules/` exclusion in `.gitignore` when you keep the tooling. It is development tooling, not an application stack. See [Repository Quality Checks](docs/development/testing.md#repository-quality-checks).
 - Extend `.editorconfig` and `.gitignore` with the conventions of your chosen technology stack.
 
 ## Project Information
