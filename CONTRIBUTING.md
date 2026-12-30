@@ -32,7 +32,8 @@ Before opening a pull request:
 
 - Review your changes for accuracy, consistency, and unintended modifications.
 - Check that links in documentation resolve correctly.
-- Run the checks described in the [Testing Strategy](docs/development/testing.md) that apply to your change.
+- Run `npm ci --ignore-scripts` once, then `npm run quality` and `npm run test:quality`, before opening a pull request. See [Repository Quality Checks](docs/development/testing.md#repository-quality-checks) for prerequisites, GitHub Actions, and limitations.
+- Run any other checks described in the [Testing Strategy](docs/development/testing.md) that apply to your change.
 
 All applicable automated checks must pass before a pull request is merged.
 

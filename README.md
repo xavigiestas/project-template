@@ -24,6 +24,7 @@ It is not an application and contains no application source code.
 - A testing strategy and quality expectations in [docs/development/testing.md](docs/development/testing.md).
 - Branching, commit, pull request, and release conventions in [docs/development/git-workflow.md](docs/development/git-workflow.md).
 - A [documentation index](docs/README.md).
+- Local and GitHub Actions quality checks for Markdown, YAML, formatting, merge conflict markers, and workflows, with a verified formatting tool and regression tests for the tooling. See [Repository Quality Checks](docs/development/testing.md#repository-quality-checks).
 - GitHub issue forms for bug reports and feature requests, and a [pull request template](.github/PULL_REQUEST_TEMPLATE.md), in [.github/](.github/).
 - Contribution guidelines in [CONTRIBUTING.md](CONTRIBUTING.md).
 - A private vulnerability reporting policy in [SECURITY.md](SECURITY.md).
@@ -37,6 +38,8 @@ It is not an application and contains no application source code.
     bug_report.yml
     config.yml
     feature_request.yml
+  workflows/
+    quality.yml
   PULL_REQUEST_TEMPLATE.md
 docs/
   architecture/
@@ -49,12 +52,27 @@ docs/
     standards.md
     testing.md
   README.md
+scripts/
+  quality/
+    check-conflicts.mjs
+    check-yaml.mjs
+    git-files.mjs
+    run-all.mjs
+    run-with-files.mjs
+    tools.json
+    tools.mjs
+tests/
+  quality/
+    quality.test.mjs
 .editorconfig
 .gitattributes
 .gitignore
+.markdownlint-cli2.yaml
 CHANGELOG.md
 CONTRIBUTING.md
 LICENSE
+package-lock.json
+package.json
 README.md
 SECURITY.md
 ```
@@ -76,6 +94,7 @@ GitHub template-based creation will become available once the repository is acti
 - Create the `bug` and `enhancement` labels used by the issue forms if your new repository does not already have them.
 - Configure repository settings separately. They are not inherited from a template; see the recommendations in the [Git Workflow](docs/development/git-workflow.md).
 - Start a new `CHANGELOG.md` for your project, keeping the `[Unreleased]` section.
+- Keep or adapt the quality tooling in `package.json` and `scripts/quality/`. It is development tooling, not an application stack. See [Repository Quality Checks](docs/development/testing.md#repository-quality-checks).
 - Extend `.editorconfig` and `.gitignore` with the conventions of your chosen technology stack.
 
 ## Project Information

@@ -1,0 +1,21 @@
+{
+  "name": "project-template",
+  "private": true,
+  "description": "Local quality tooling for the repository. Not an application stack.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "lint:markdown": "node scripts/quality/run-with-files.mjs markdown",
+    "lint:yaml": "node scripts/quality/check-yaml.mjs",
+    "lint:format": "node scripts/quality/run-with-files.mjs format",
+    "lint:conflicts": "node scripts/quality/check-conflicts.mjs",
+    "quality": "node scripts/quality/run-all.mjs",
+    "test:quality": "node --test tests/quality/*.test.mjs"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.25.0",
+    "yaml": "2.9.1"
+  }
+}

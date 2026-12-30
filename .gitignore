@@ -45,3 +45,6 @@ $RECYCLE.BIN/
 id_rsa
 id_ed25519
 credentials.json
+
+# Local tooling dependencies
+node_modules/

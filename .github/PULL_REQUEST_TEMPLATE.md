@@ -1,5 +1,6 @@
 <!-- Use a Conventional Commits title, for example "fix: handle empty input". See docs/development/git-workflow.md. -->
 
+<!-- markdownlint-disable-next-line MD041 -->
 ## Summary
 
 <!-- Describe the purpose of this pull request. -->
