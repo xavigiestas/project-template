@@ -1,0 +1,46 @@
+{
+  "editorconfig-checker": {
+    "version": "v4.1.0",
+    "repository": "editorconfig-checker/editorconfig-checker",
+    "platforms": {
+      "win32-x64": "windows-amd64",
+      "win32-arm64": "windows-arm64",
+      "linux-x64": "linux-amd64",
+      "linux-arm64": "linux-arm64",
+      "darwin-x64": "darwin-all",
+      "darwin-arm64": "darwin-all"
+    },
+    "assets": {
+      "windows-amd64": {
+        "archive": "editorconfig-checker-windows-amd64.tar.gz",
+        "archiveSha256": "d3769b969abe974828e391deb0b94867076050f57c82f14988ee72eaf33a863b",
+        "executable": "editorconfig-checker.exe",
+        "executableSha256": "5ac8bda96cab96afaccea79a69148c6652861ab5ac6348a1b349557893da62c0"
+      },
+      "windows-arm64": {
+        "archive": "editorconfig-checker-windows-arm64.tar.gz",
+        "archiveSha256": "4eb4cca4134ea5e5cd03650d6af38131f42e5f4f8944fd80ec723fa6de275182",
+        "executable": "editorconfig-checker.exe",
+        "executableSha256": "195b15873e94b7d2a14e5dff56421d101e8d91f3306127eaa9c314878dca5d6b"
+      },
+      "linux-amd64": {
+        "archive": "editorconfig-checker-linux-amd64.tar.gz",
+        "archiveSha256": "2f83e123eaa339172d06548ed726a969d774965b4ddc76cad314959080c2337e",
+        "executable": "editorconfig-checker",
+        "executableSha256": "2ad270ba12f1e8e38d114b8ee8a01f309fa1823ae1b7cb61c47d9f2f8877e87b"
+      },
+      "linux-arm64": {
+        "archive": "editorconfig-checker-linux-arm64.tar.gz",
+        "archiveSha256": "ed84e86445d4880cc6098626b70c70e74348a9ce6831842fdc56f0cf16cd28e9",
+        "executable": "editorconfig-checker",
+        "executableSha256": "aa7eb715dffa8d2e9b14dc735fbc617ddaa7f5e218514dc67854dbb609284ef7"
+      },
+      "darwin-all": {
+        "archive": "editorconfig-checker-darwin-all.tar.gz",
+        "archiveSha256": "b3546685561e12478214289300ff6be7b84991c32026540f416ada8f62f98a32",
+        "executable": "editorconfig-checker",
+        "executableSha256": "511ebe3266c47d6b46c71091c9a088a6171df64a4ae146ae80e06a943c1e5362"
+      }
+    }
+  }
+}

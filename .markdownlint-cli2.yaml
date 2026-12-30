@@ -1,0 +1,4 @@
+config:
+  default: true
+  # Long lines are acceptable in prose and tables.
+  MD013: false

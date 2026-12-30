@@ -1,0 +1,24 @@
+# Normalize line endings to LF by default.
+* text=auto eol=lf
+
+# Windows scripts require CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary formats: no conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.tar binary
+*.7z binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary

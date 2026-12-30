@@ -1,0 +1,59 @@
+name: Feature Request
+description: Suggest a new feature or an improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement.
+
+        Acceptance criteria can be refined during discussion, but they must be defined before implementation starts, as described in the Definition of Ready in `docs/development/standards.md`.
+  - type: textarea
+    id: problem-or-motivation
+    attributes:
+      label: Problem or motivation
+      description: The problem you want to solve or the need behind this request.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: A clear and concise description of what you would like to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives-considered
+    attributes:
+      label: Alternatives considered
+      description: Other solutions or workarounds you have considered.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: The conditions that must be met for this request to be considered complete.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Any other information that may help, such as examples or related issues.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked existing issues and this request has not been made.
+          required: true
+        - label: This issue does not contain secrets or sensitive information.
+          required: true
