@@ -18,6 +18,8 @@ It is not an application and contains no application source code.
 - Line-ending normalization and binary file handling through [.gitattributes](.gitattributes).
 - A generic [.gitignore](.gitignore) covering operating system files, local IDE settings, temporary files, logs, local environment files, and private keys and credentials.
 - The [MIT License](LICENSE).
+- An [architecture documentation guide](docs/architecture/README.md) with an optional C4 model reference.
+- [Architecture Decision Record](docs/decisions/README.md) conventions and a reusable [ADR template](docs/decisions/0000-adr-template.md).
 - Engineering standards, a Definition of Ready, and a Definition of Done in [docs/development/standards.md](docs/development/standards.md).
 - A testing strategy and quality expectations in [docs/development/testing.md](docs/development/testing.md).
 - Branching, commit, pull request, and release conventions in [docs/development/git-workflow.md](docs/development/git-workflow.md).
@@ -30,6 +32,11 @@ It is not an application and contains no application source code.
 
 ```text
 docs/
+  architecture/
+    README.md
+  decisions/
+    0000-adr-template.md
+    README.md
   development/
     git-workflow.md
     standards.md

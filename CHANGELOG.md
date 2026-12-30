@@ -20,3 +20,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Testing strategy and quality expectations in `docs/development/testing.md`.
 - Git workflow, commit, pull request, and release conventions in `docs/development/git-workflow.md`.
 - Documentation index in `docs/README.md`.
+- Architecture documentation guide with an optional C4 model reference in `docs/architecture/README.md`.
+- Architecture Decision Record conventions in `docs/decisions/README.md` and a reusable template in `docs/decisions/0000-adr-template.md`.

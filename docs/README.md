@@ -2,6 +2,11 @@
 
 Index of the technical documentation.
 
+## Architecture
+
+- [Architecture Documentation](architecture/README.md): guide for documenting system architecture progressively, with the optional C4 model.
+- [Architecture Decision Records](decisions/README.md): ADR conventions, statuses, and the [ADR template](decisions/0000-adr-template.md).
+
 ## Development
 
 - [Engineering Standards](development/standards.md): design principles, security, dependencies, lifecycle, Definition of Ready, and Definition of Done.

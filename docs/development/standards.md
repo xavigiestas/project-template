@@ -70,7 +70,7 @@ Report vulnerabilities as described in [SECURITY.md](../../SECURITY.md).
 
 - Treat documentation as code: version it, review it, and update it with the behavior it describes.
 - Keep a single source of truth for each rule. Link to it instead of duplicating it.
-- Record significant architectural decisions in architectural decision records (ADRs).
+- Record significant architectural decisions in architectural decision records (ADRs), following the [ADR guide](../decisions/README.md).
 
 ## Development Lifecycle
 
