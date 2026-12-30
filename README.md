@@ -1,2 +1,60 @@
 # project-template
-A technology-agnostic project template providing engineering standards, repository conventions, documentation, and automated quality checks for maintainable software projects.
+
+A technology-agnostic repository foundation for consistent, maintainable, and professional software projects.
+
+## Status
+
+This repository is under initial development and has no stable release yet. The first stable release is planned as `v1.0.0`.
+
+## Purpose and Audience
+
+This repository is a reusable foundation for professional software projects. It is intended for developers and teams who want consistent repository conventions from the first commit, without committing to a specific language, framework, or hosting provider.
+
+It is not an application and contains no application source code.
+
+## Available Features
+
+- Consistent editor formatting through [.editorconfig](.editorconfig): UTF-8, LF line endings, two-space indentation, and final newlines.
+- Line-ending normalization and binary file handling through [.gitattributes](.gitattributes).
+- A generic [.gitignore](.gitignore) covering operating system files, local IDE settings, temporary files, logs, local environment files, and private keys and credentials.
+- The [MIT License](LICENSE).
+- Contribution guidelines in [CONTRIBUTING.md](CONTRIBUTING.md).
+- A private vulnerability reporting policy in [SECURITY.md](SECURITY.md).
+- A record of notable changes, following Keep a Changelog, in [CHANGELOG.md](CHANGELOG.md).
+
+## Repository Structure
+
+```text
+.editorconfig
+.gitattributes
+.gitignore
+CHANGELOG.md
+CONTRIBUTING.md
+LICENSE
+README.md
+SECURITY.md
+```
+
+## Usage
+
+GitHub template-based creation will become available once the repository is activated as a template. Until then, reuse the foundation manually:
+
+1. Clone or download this repository.
+2. Copy the required public template files into your new repository.
+3. Customize the documentation as described below.
+4. Make your first commit in the new repository.
+
+## Customization
+
+- Replace the project name and description in `README.md`.
+- Choose an appropriate license for your new project. Preserve the original copyright and MIT license notices for reused material where required.
+- Review `CONTRIBUTING.md` and `SECURITY.md`, and adapt them to your project and reporting channels.
+- Start a new `CHANGELOG.md` for your project, keeping the `[Unreleased]` section.
+- Extend `.editorconfig` and `.gitignore` with the conventions of your chosen technology stack.
+
+## Project Information
+
+- [Contributing](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+- [License](LICENSE)
