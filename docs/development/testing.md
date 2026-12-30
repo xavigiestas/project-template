@@ -110,7 +110,13 @@ The cache is inside `node_modules/`, which Git ignores, and `npm ci` removes it.
 4. Update only `tools.json`: the version, the archive checksums, and the executable checksums.
 5. Run `npm run quality` and `npm run test:quality`.
 
-Never take a checksum from an unverified download alone. The current pin is `v4.1.0`. Its release attestation and the five archives were verified with the commands above, and its archive checksums match both `checksums.txt` and the digests reported by GitHub.
+Never take a checksum from an unverified download alone. `tools.json` is the authoritative source for the pinned version and checksums.
+
+#### Updating Other Pinned Tools
+
+- **GitHub Actions:** choose a published (not pre-release) version from the official upstream repository, and resolve its tag to a full commit SHA, dereferencing annotated tags. Confirm that the commit belongs to the upstream repository. Update the SHA and its version comment together.
+- **actionlint:** update `ACTIONLINT_VERSION` and `ACTIONLINT_SHA256` in the workflow together. Take the checksum from the upstream release's checksum file, and confirm it matches the digest GitHub reports for the asset.
+- **After any update:** run `npm run quality` and `npm run test:quality`, and run `actionlint` locally.
 
 ### GitHub Actions
 
@@ -137,7 +143,7 @@ Actions are pinned to full commit SHAs. Configure the `Quality` check as a requi
 - The conflict marker check is a heuristic. It reports `<<<<<<<` and `>>>>>>>` at the start of a line, and `=======` or `|||||||` inside a conflict block. Documentation that shows these markers at the start of a line is reported.
 - The binary heuristic can misclassify a file whose first null byte appears after 8,000 bytes.
 - Integrity verification protects the download and the cache. It does not protect against someone who can already modify files and scripts in the working tree.
-- Validation was executed on Windows (x64) only. The Linux and macOS code paths, including extraction and file permissions, are not exercised, and the GitHub Actions workflow has not been executed on GitHub.
+- The formatting tool is supported on the platforms listed above, but the GitHub Actions workflow runs on Linux only. Other platforms and architectures are not independently validated by this repository's CI.
 
 ### Dependency Advisory: KaTeX (GHSA-238p-pmpm-9mq7)
 
