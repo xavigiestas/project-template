@@ -24,6 +24,7 @@ It is not an application and contains no application source code.
 - A testing strategy and quality expectations in [docs/development/testing.md](docs/development/testing.md).
 - Branching, commit, pull request, and release conventions in [docs/development/git-workflow.md](docs/development/git-workflow.md).
 - A [documentation index](docs/README.md).
+- GitHub issue forms for bug reports and feature requests, and a [pull request template](.github/PULL_REQUEST_TEMPLATE.md), in [.github/](.github/).
 - Contribution guidelines in [CONTRIBUTING.md](CONTRIBUTING.md).
 - A private vulnerability reporting policy in [SECURITY.md](SECURITY.md).
 - A record of notable changes, following Keep a Changelog, in [CHANGELOG.md](CHANGELOG.md).
@@ -31,6 +32,12 @@ It is not an application and contains no application source code.
 ## Repository Structure
 
 ```text
+.github/
+  ISSUE_TEMPLATE/
+    bug_report.yml
+    config.yml
+    feature_request.yml
+  PULL_REQUEST_TEMPLATE.md
 docs/
   architecture/
     README.md
@@ -66,6 +73,7 @@ GitHub template-based creation will become available once the repository is acti
 - Replace the project name and description in `README.md`.
 - Choose an appropriate license for your new project. Preserve the original copyright and MIT license notices for reused material where required.
 - Review `CONTRIBUTING.md`, `SECURITY.md`, and the documents in `docs/`, and adapt them to your project and reporting channels.
+- Create the `bug` and `enhancement` labels used by the issue forms if your new repository does not already have them.
 - Configure repository settings separately. They are not inherited from a template; see the recommendations in the [Git Workflow](docs/development/git-workflow.md).
 - Start a new `CHANGELOG.md` for your project, keeping the `[Unreleased]` section.
 - Extend `.editorconfig` and `.gitignore` with the conventions of your chosen technology stack.

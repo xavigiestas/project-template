@@ -15,6 +15,13 @@ This repository uses GitHub Flow with `main` as the default branch.
 
 Branch naming, Conventional Commits, pull request rules, and releases are defined in the [Git Workflow](docs/development/git-workflow.md).
 
+## Issues and Pull Requests
+
+- Use the Bug Report or Feature Request form to open an issue. Use a blank issue for technical work and other tasks the forms do not cover.
+- Check existing issues first, and never include secrets or sensitive information.
+- Complete every section of the pull request template. Report passed, failed, and unexecuted checks accurately, and justify any item that does not apply.
+- Use a Conventional Commits pull request title.
+
 ## Standards
 
 Follow the [Engineering Standards](docs/development/standards.md), including the Definition of Ready and the Definition of Done. Follow the formatting rules in [.editorconfig](.editorconfig).
