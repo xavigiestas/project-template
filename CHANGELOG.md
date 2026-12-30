@@ -16,3 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Contribution guidelines in `CONTRIBUTING.md`.
 - Private vulnerability reporting policy in `SECURITY.md`.
 - Changelog following Keep a Changelog.
+- Engineering standards with a Definition of Ready and a Definition of Done in `docs/development/standards.md`.
+- Testing strategy and quality expectations in `docs/development/testing.md`.
+- Git workflow, commit, pull request, and release conventions in `docs/development/git-workflow.md`.
+- Documentation index in `docs/README.md`.

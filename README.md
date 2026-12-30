@@ -18,6 +18,10 @@ It is not an application and contains no application source code.
 - Line-ending normalization and binary file handling through [.gitattributes](.gitattributes).
 - A generic [.gitignore](.gitignore) covering operating system files, local IDE settings, temporary files, logs, local environment files, and private keys and credentials.
 - The [MIT License](LICENSE).
+- Engineering standards, a Definition of Ready, and a Definition of Done in [docs/development/standards.md](docs/development/standards.md).
+- A testing strategy and quality expectations in [docs/development/testing.md](docs/development/testing.md).
+- Branching, commit, pull request, and release conventions in [docs/development/git-workflow.md](docs/development/git-workflow.md).
+- A [documentation index](docs/README.md).
 - Contribution guidelines in [CONTRIBUTING.md](CONTRIBUTING.md).
 - A private vulnerability reporting policy in [SECURITY.md](SECURITY.md).
 - A record of notable changes, following Keep a Changelog, in [CHANGELOG.md](CHANGELOG.md).
@@ -25,6 +29,12 @@ It is not an application and contains no application source code.
 ## Repository Structure
 
 ```text
+docs/
+  development/
+    git-workflow.md
+    standards.md
+    testing.md
+  README.md
 .editorconfig
 .gitattributes
 .gitignore
@@ -48,12 +58,14 @@ GitHub template-based creation will become available once the repository is acti
 
 - Replace the project name and description in `README.md`.
 - Choose an appropriate license for your new project. Preserve the original copyright and MIT license notices for reused material where required.
-- Review `CONTRIBUTING.md` and `SECURITY.md`, and adapt them to your project and reporting channels.
+- Review `CONTRIBUTING.md`, `SECURITY.md`, and the documents in `docs/`, and adapt them to your project and reporting channels.
+- Configure repository settings separately. They are not inherited from a template; see the recommendations in the [Git Workflow](docs/development/git-workflow.md).
 - Start a new `CHANGELOG.md` for your project, keeping the `[Unreleased]` section.
 - Extend `.editorconfig` and `.gitignore` with the conventions of your chosen technology stack.
 
 ## Project Information
 
+- [Documentation](docs/README.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
 - [Changelog](CHANGELOG.md)

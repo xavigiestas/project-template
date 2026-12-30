@@ -10,30 +10,22 @@ This repository uses GitHub Flow with `main` as the default branch.
 2. Create a short-lived branch from `main`.
 3. Make focused changes that address a single concern.
 4. Open a pull request against `main`.
-5. Address review feedback until the pull request is approved.
+5. Complete the applicable review process and address any review feedback.
 6. Pull requests are integrated with Squash and Merge.
 
-## Commit Messages
+Branch naming, Conventional Commits, pull request rules, and releases are defined in the [Git Workflow](docs/development/git-workflow.md).
 
-Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages and pull request titles. Because pull requests are squash-merged, use the pull request title as the basis for the final squash commit message and confirm it before merging.
+## Standards
 
-Examples:
-
-```text
-feat: add issue templates
-fix: correct a broken documentation link
-docs: clarify customization steps
-chore: update repository configuration
-```
+Follow the [Engineering Standards](docs/development/standards.md), including the Definition of Ready and the Definition of Done. Follow the formatting rules in [.editorconfig](.editorconfig).
 
 ## Validation
 
 Before opening a pull request:
 
 - Review your changes for accuracy, consistency, and unintended modifications.
-- Follow the formatting rules in [.editorconfig](.editorconfig).
 - Check that links in documentation resolve correctly.
-- Run any automated quality checks that apply to your change.
+- Run the checks described in the [Testing Strategy](docs/development/testing.md) that apply to your change.
 
 All applicable automated checks must pass before a pull request is merged.
 
